@@ -6,3 +6,4 @@ namespace Human.Models.Entities
     {
     }
 }
+
